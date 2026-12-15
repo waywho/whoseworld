@@ -16,7 +16,7 @@ experimental:
 build:
   args:
     BUNDLER_VERSION: 2.6.2
-    RUBY_VERSION: 3.3.2
+    RUBY_VERSION: 4.0.10
   build_target: app
 
 deploy:

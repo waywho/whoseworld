@@ -98,8 +98,6 @@ gem "ruby-vips", "~> 2.3"
 
 gem "aws-sdk-s3", require: false
 
-gem "openssl", "3.3.2"
-
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem "debug", platforms: %i[ mri mingw x64_mingw ]
@@ -117,6 +115,7 @@ group :development do
   gem "letter_opener"
 
   gem "pry-remote"
+  gem "readline" # pry-remote 0.1.8 requires it, and Ruby 4.0 does not include it
 
   gem "listen"
   gem "actioncable"
