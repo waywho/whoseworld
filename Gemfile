@@ -13,7 +13,7 @@ gem "propshaft"
 gem "pg", "~> 1.5"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 6.0"
+gem "puma", "~> 7.2"
 
 gem "importmap-rails", "2.2.3"
 
@@ -93,7 +93,8 @@ gem "nice_partials"
 gem "haml-rails", "~> 2.1.0"
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
+gem "ruby-vips", "~> 2.3"
 
 gem "aws-sdk-s3", require: false
 
