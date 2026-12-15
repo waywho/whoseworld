@@ -20,9 +20,9 @@ module Whoseworld
     config.hosts = nil
     config.importmap.paths << ActiveAdmin::Engine.root.join("config", "importmap.rb")
 
-    config.view_component.generate_sidecar = true
+    config.view_component.generate.sidecar = true
     config.view_component.previews.paths << "#{Rails.root}/test/components/previews"
-    config.view_component.default_preview_layout = "component_preview"
+    config.view_component.previews.default_layout = "component_preview"
     config.view_component.generate.preview = true
   end
 end
